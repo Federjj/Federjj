@@ -8,14 +8,7 @@ Busco mi primer puesto en infraestructura, soporte de TI, redes o desarrollo. Di
 
 ## Proyectos
 
-### BovApp (código privado)
-
-Sistema de gestión de la flota de buses de una empresa de transporte, en uso desde 2026. Reemplazó las hojas de Excel con las que se llevaban las cuentas: días trabajados, ingresos y gastos por bus. Además reúne tarifas, facturas y documentos del negocio, con reportes y un asistente por texto y voz que consulta y registra los datos. Lo diseñé, lo construí y lo mantengo solo: web, app Android, despliegue con Docker y copias de seguridad de la base de datos.
-
-`FastAPI` `PostgreSQL` `React` `TypeScript` `Docker` `WebSockets`
-
-### Otros proyectos
-
+- **BovApp** (código privado): sistema de gestión de la flota de buses de una empresa de transporte, en uso desde 2026. Reemplazó las hojas de Excel con las que se llevaban las cuentas: días trabajados, ingresos y gastos por bus. Además reúne tarifas, facturas y documentos del negocio, con reportes y un asistente por texto y voz que consulta y registra los datos. Lo diseñé, lo construí y lo mantengo solo: web, app Android, despliegue con Docker y copias de seguridad de la base de datos. `FastAPI` `PostgreSQL` `React` `TypeScript` `Docker` `WebSockets`
 - **[SIFEC](https://github.com/Federjj/SIMPAC)** ([ver en vivo](https://simpac-v7nf.vercel.app)): proyecto universitario en equipo. Web y app Android que reúnen los datos oficiales del Fenómeno El Niño en el Perú (SENAMHI, ANA, ENFEN) sobre un mapa. En producción desde noviembre de 2026. Hice la mayor parte: conectores de datos, base, backend, web, app Android y despliegue. `FastAPI` `Celery` `Redis` `PostgreSQL + PostGIS` `React` `Leaflet` `Kotlin` `Docker`
 
 ## Con qué trabajo
